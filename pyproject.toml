@@ -1,0 +1,8 @@
+[project]
+name = "uma-statusline"
+version = "0.1.0"
+description = "Uma-inspired two-row status line for Claude Code (stdlib only)"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["uma_statusline"]
