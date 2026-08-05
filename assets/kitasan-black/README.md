@@ -49,3 +49,16 @@ The full commissioning brief for hand-drawn replacement art (character
 design rules, palette, animation rules) is `docs/sprite-commission.md` - it
 predates this imported GIF art and is kept as reference process
 documentation, not as the current pipeline.
+
+## Licence
+
+This artwork is fan-derived pixel art of Kitasan Black, a character from
+*Uma Musume: Pretty Derby* (Cygames). It is **not** covered by the project's
+MIT licence, is not owned by this project, and is not offered for
+redistribution or commercial use. It ships so the mascot works out of the box.
+
+Replace it with your own frames and the whole repository is MIT-clean:
+
+```bash
+python3 scripts/import_sprite_art.py path/to/your/frames
+```

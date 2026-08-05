@@ -322,6 +322,21 @@ Automated tests cannot judge visual appearance. Validate manually in cmux:
 
 **Concurrency** — two Claude sessions in separate panes animating independently (working in one, idle in the other).
 
+## Licence and artwork
+
+The **source code** in this repository is MIT licensed — see [LICENSE](LICENSE).
+
+The **sprite artwork** under `assets/kitasan-black/` is not. It is fan-derived
+pixel art of Kitasan Black, a character from *Uma Musume: Pretty Derby*
+(Cygames). It is included here so the mascot works out of the box, but it is
+not covered by the MIT licence, is not owned by this project, and is not
+offered for redistribution or commercial use. All rights to the underlying
+character remain with their respective owners.
+
+If you are reusing this project, swap in your own art — the renderer takes any
+PNG sequence, see [Replacing Sprite Art](#replacing-sprite-art). The included
+frames are a demonstration, not a dependency.
+
 ## Requirements
 
 - Python 3.9 or later
