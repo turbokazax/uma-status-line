@@ -5,10 +5,7 @@ model, working directory, Git branch and context-window usage. Below it, a
 chibi horse-girl sprite stands still while you think and animates while Claude
 is working.
 
-```text
-Opus │ ~/dev/project │ git: feature/statusline │ CTX [███████░░░░░] 62%
-      ⠂⠒⠐ ⠀⠀⠒⠒⠦⡤⠾⠶⡷⢄⠀⠀ ✦  DASH
-```
+![The Uma status line running in a terminal: an info row above an animated chibi horse-girl sprite](uma-status-line-demo.gif)
 
 Python 3.9+, standard library only. No network calls, no third-party packages. Runs ~once per second as a subprocess, printing status rows to stdout.
 
